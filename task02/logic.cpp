@@ -1,21 +1,24 @@
 #include "logic.h"
 
-int recursion(int number) {
-	if (number == 0) {
-		return 1;
+bool recursion(int number) {
+	if (number <= 0) {
+		return false;
 	}
 
-	return recursion(number - 1) * 2;
+	if (number == 1) {
+		return true;
+	}
+
+	if (number % 3 != 0) {
+		return false;
+	}
+
+	return recursion(number / 3);
 }
 
-int get_number(int index) {
-	if (index <= 0) {
-		return -1;
-	}
-
-
-
-	return recursion(index);
+bool get_number(int number) {
+	
+	return recursion(number);
 
 }
 

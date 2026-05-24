@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
 
-int recursion(int number);
-int get_number(int index);
-#pragma once
+bool recursion(int number);
+bool get_number(int number);
+
